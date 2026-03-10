@@ -1,0 +1,1 @@
+docker run --rm android-platform-tools adb "$@"
